@@ -13,9 +13,8 @@ O projeto atende aos seguintes critérios da prova:
     * Stroke da linha do input: `#1D1B20` (Padrão), `#6750A4` (Foco) e `#B3261E` (Erro).
 
 2.  **Lógica de Validação:**
-    * O botão é sempre clicável para acionar a validação.
     * A cor do botão muda para verde (`#34C759`) com os dois campos preenchidos
-    * Mensagens de erro visual (linha vermelha e texto) exibidas somente se não tiver um email valído e com uma senha com 4 ou mais caracteres.
+    * Mensagens de erro visual serám exibidas somente se não tiver um email valído e com uma senha com 4 ou mais caracteres.
 
 3.  **Navegação e Home:**
     * Navegação para a `HomeActivity` após login bem-sucedido.
