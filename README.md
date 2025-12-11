@@ -25,4 +25,4 @@ O projeto atende aos seguintes critérios da prova:
 | Nome | Função |
 | :--- | :--- |
 | **Saulo Rodrigues Brilhante** | Desenvolvimento e Implementação Android |
-| **Bianca** | Colaboração e Revisão |
+| **Bianca de Oliveira Alves** | Colaboração e Revisão |
