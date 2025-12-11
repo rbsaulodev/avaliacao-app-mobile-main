@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:material="http://schemas.android.com/apk/res-auto">
+
+    <item android:color="@color/input_line_error" android:state_focused="true" material:state_error="true"/>
+    <item android:color="@color/input_line_error" material:state_error="true"/>
+
+    <item android:color="@color/input_line_focus" android:state_focused="true"/>
+
+    <item android:color="@color/input_line_filled"/>
+</selector>

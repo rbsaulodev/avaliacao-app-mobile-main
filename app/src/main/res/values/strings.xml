@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LoginAppAvaliacao</string>
+    <string name="welcome_message">Bem vindo, %s</string>
+</resources>
